@@ -1,0 +1,2 @@
+# federated-machine-learning-for-predicting-Animal-to-Human-Zoonotic-Disease-Outbreak
+This project implements a privacy-preserving federated machine learning framework to predict zoonotic disease outbreaks (animal-to-human transmission). By leveraging distributed datasets from farms, hospitals, and wildlife monitoring systems, the framework enables collaborative model training without sharing sensitive raw data
